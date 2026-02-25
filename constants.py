@@ -1,0 +1,12 @@
+# Parametres gènèraux
+GRID_W, GRID_H = 30, 20
+CASE = 28
+MARGE = 10
+MAX_OBSTACLE_RATIO = 0.20
+MIN_ROBOTS, MAX_ROBOTS = 2, 6
+ENERGIE_MIN, ENERGIE_MAX = 500, 3000
+SENS = 4
+COUT_ENERGIE = {
+    "DD": 5, "AL": 1, "PS": 4, "FT": 4,
+    "MI": 10, "TH": 3, "TV": 3, "IN": 20, "TT": 4,}
+DOMMAGE = {"MINE_HIT": 200, "SHOT_HIT": 20}
